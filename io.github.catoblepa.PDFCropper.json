@@ -24,8 +24,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://poppler.freedesktop.org/poppler-26.11.0.tar.xz",
-          "sha256": "41c32680160addf5a8dd7a830e4869c01e9f6bee1abb91e44fabd1ba9d7828fb",
+          "url": "https://poppler.freedesktop.org/poppler-26.12.0.tar.xz",
+          "sha256": "1c15f3b4ce790e30bc3c4d32d98efb068a4d48701820ea377d257ced083be024",
           "x-checker-data": {
             "type": "anitya",
             "project-id": 3686,
@@ -61,8 +61,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://api.github.com/repos/tesseract-ocr/tesseract/tarball/5.5.4",
-          "sha256": "01780edb963b0397ad369e9eabb9c3403a259e19ab73b03cd73197cc50c7a001",
+          "url": "https://api.github.com/repos/tesseract-ocr/tesseract/tarball/5.5.5",
+          "sha256": "bec7598a041e4ad72bb5bf16509565c98a46ccef3b3d11322352ec1575b96313",
           "archive-type": "tar-gzip",
           "x-checker-data": {
             "type": "github",
@@ -147,8 +147,8 @@
       "sources": [
         {
           "type": "file",
-          "url": "https://files.pythonhosted.org/packages/5b/ef/11ed995bd10a1632f7fea3da38ae8d42bc3ccc5b9969fe04d8620c844408/pypdf-7.1.1-py3-none-any.whl",
-          "sha256": "04c5680d4b4cfa04ab505b09393fc949860c34a4dad6565284d11a2f5c3ce8b1",
+          "url": "https://files.pythonhosted.org/packages/b6/62/0194fc291a32e91697edb7634ea359dbd2bddc4dbc791e5d0259400f2518/pypdf-7.3.0-py3-none-any.whl",
+          "sha256": "bbd889459bc177355eac656becfcfc17ea80f8e6f89d988326c9da360c1cd6eb",
           "x-checker-data": {
             "type": "pypi",
             "name": "pypdf",
