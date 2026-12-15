@@ -147,8 +147,8 @@
       "sources": [
         {
           "type": "file",
-          "url": "https://files.pythonhosted.org/packages/b6/62/0194fc291a32e91697edb7634ea359dbd2bddc4dbc791e5d0259400f2518/pypdf-7.3.0-py3-none-any.whl",
-          "sha256": "bbd889459bc177355eac656becfcfc17ea80f8e6f89d988326c9da360c1cd6eb",
+          "url": "https://files.pythonhosted.org/packages/71/66/ee656e10e45e7b452921a1dacf4a76878c89885fea815f96b1b55e07ec1a/pypdf-7.4.0-py3-none-any.whl",
+          "sha256": "3a424a03c8eb7fee05a7224b74db97f117b2fadb1627bfdee0cf5b27561492e9",
           "x-checker-data": {
             "type": "pypi",
             "name": "pypdf",
