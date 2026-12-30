@@ -61,8 +61,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://api.github.com/repos/tesseract-ocr/tesseract/tarball/5.5.5",
-          "sha256": "bec7598a041e4ad72bb5bf16509565c98a46ccef3b3d11322352ec1575b96313",
+          "url": "https://api.github.com/repos/tesseract-ocr/tesseract/tarball/5.5.6",
+          "sha256": "58f1a1d78e0aee3560c7ab407f75742adc014eebe5b5e5b27decc0c711acecae",
           "archive-type": "tar-gzip",
           "x-checker-data": {
             "type": "github",
@@ -147,8 +147,8 @@
       "sources": [
         {
           "type": "file",
-          "url": "https://files.pythonhosted.org/packages/71/66/ee656e10e45e7b452921a1dacf4a76878c89885fea815f96b1b55e07ec1a/pypdf-7.4.0-py3-none-any.whl",
-          "sha256": "3a424a03c8eb7fee05a7224b74db97f117b2fadb1627bfdee0cf5b27561492e9",
+          "url": "https://files.pythonhosted.org/packages/22/9e/d1dfa9f3fe72390050fff365c34137aab93f9d46771046fdd33ba0281ada/pypdf-7.4.2-py3-none-any.whl",
+          "sha256": "50c057d2928b337757944aff50d9da4f72666381f9f94f3684f490f1380bd3f7",
           "x-checker-data": {
             "type": "pypi",
             "name": "pypdf",
